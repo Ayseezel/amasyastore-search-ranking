@@ -1,0 +1,1 @@
+# amasyastore-search-ranking
